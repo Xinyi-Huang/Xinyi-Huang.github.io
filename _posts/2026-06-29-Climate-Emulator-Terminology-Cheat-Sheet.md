@@ -19,8 +19,9 @@ It could be wrong but I hope that it is partially helpful!
 
 
 
-![]({% link /posts/2026-06-29-Climate-Emulator-Terminology-Cheat-Sheet/Climate_Emulator_Terminology_Cheat_Sheet.png %}){: style="max-width:50em; height:auto; width:auto;"}
+![]({% link /posts/2026-06-29-Climate-Emulator-Terminology-Cheat-Sheet/Climate Emulator Terminology Cheat Sheet - v2.0_Page1.png %}){: style="max-width:50em; height:auto; width:auto;"}
+![]({% link /posts/2026-06-29-Climate-Emulator-Terminology-Cheat-Sheet/Climate Emulator Terminology Cheat Sheet - v2.0_Page2.png %}){: style="max-width:50em; height:auto; width:auto;"}
 
-For PDF version, please check [<u>this</u>]({% link /assets/files/Climate Emulator Terminology Cheat Sheet.pdf %})!
+For PDF version, please check [<u>this</u>]({% link /posts/2026-06-29-Climate-Emulator-Terminology-Cheat-Sheet/Climate Emulator Terminology Cheat Sheet - v2.0.pdf %})!
 
 
